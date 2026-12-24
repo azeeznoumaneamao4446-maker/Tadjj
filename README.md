@@ -1,3 +1,25 @@
+# Projet E-commerce T (TADJ)
+
+Plateforme e-commerce hybride modulaire développée en **Laravel** (PHP 8.2+ / MySQL) avec **Blade**, **Bootstrap 5** et **JavaScript vanilla**. Elle permet de gérer un catalogue mixte (produits physiques, produits numériques et prestations/services), des variantes optionnelles, une commande invitée (sans compte obligatoire), une tarification de livraison par zone/ville et une couche de paiement extensible (espèces à la livraison, carte bancaire, adaptateur Mobile Money).
+
+## Stack technique
+
+* **Back-end :** PHP 8.2+, Laravel (MVC + couche `Services/`), Eloquent ORM
+* **Base de données :** MySQL 8.x / MariaDB 10.6+ (`utf8mb4_unicode_ci`)
+* **Front-end :** Blade, Bootstrap 5, `variables.css` (charte provisoire remplaçable), JS vanilla
+* **Stockage :**
+  * Visuels publics : `storage/app/public/products/` (lié via `php artisan storage:link`)
+  * Fichiers numériques payants : `storage/app/private/digital_products/` (hors accès public direct)
+
+## Installation locale
+
+1. Cloner le dépôt :
+   ```bash
+   git clone <url-du-repo> tadj
+   cd tadj
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
